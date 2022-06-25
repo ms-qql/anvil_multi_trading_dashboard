@@ -12,7 +12,7 @@ services:
   server_config: {}
 package_name: Trading_Dashboard
 allow_embedding: false
-name: Clone of Trading Dashboard
+name: Multi-Trading Dashboard
 runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
 metadata: {logo_img: 'asset:Logo TradingDashboard v01.jpg'}
 startup_form: Homepage
