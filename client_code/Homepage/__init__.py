@@ -17,7 +17,7 @@ instrument_list = [(instrument['name']) for instrument in app_tables.instruments
 subaccount_list = [(subaccount['name']) for subaccount in app_tables.subaccounts.search()] 
 tradedirection_list = [(tradedirection['name']) for tradedirection in app_tables.trade_directions.search()]
 user_list = ['user1_ms', 'user2_jf','user3_qq', 'user4_arf', 'user5_anf','user6_als','user7_ber','user8_mah']
-
+user_selection_list = [] # Selected users
 
 
 class Homepage(HomepageTemplate):
@@ -100,11 +100,21 @@ class Homepage(HomepageTemplate):
 
   def get_user(self):
     # Initial values for drop-down menu
-    user_selected = 'user1_ms' 
+    '''user_selected = 'user1_ms' 
     # Update values in case new field in drop-down is selected
     if self.user_drop_down.selected_value:
-      user_selected = self.user_drop_down.selected_value
-    return user_selected
+      user_selected = self.user_drop_down.selected_value'''
+      
+    user1_checked = self.user1_check_box.checked
+    user2_checked = self.user2_check_box.checked
+    user3_checked = self.user3_check_box.checked
+    user4_checked = self.user4_check_box.checked    
+    user5_checked = self.user5_check_box.checked
+    user6_checked = self.user6_check_box.checked
+    user7_checked = self.user7_check_box.checked    
+    user_selection_list = [user1_checked, user2_checked,user3_checked, user4_checked, user5_checked, user6_checked, user7_checked]
+    #print('User selection: ', user_selection_list)
+    return user_selection_list
       
   # -------------- Event functions ----------------------------------    
   
@@ -158,7 +168,8 @@ class Homepage(HomepageTemplate):
     # Read drop-down menus drop-down menus
     subaccount_selected = self.get_subaccount()
     tradedirection_selected = self.get_tradedirection()
-    user_selected = self.get_user()
+    #user_selected = self.get_user()
+    users_selected = self.get_user()    
     # Read all other input fields
     targetposition_selected = self.input_target_position.text
     batchsize_selected = self.input_batch_size.text
@@ -175,11 +186,16 @@ class Homepage(HomepageTemplate):
     ok_clicked = alert(title='Are you sure?', large=True)
     if ok_clicked:
         print('Execution Button pressed!')
-        anvil.server.call('update_tradeexecution_table', coin1, coin2, coin3, 
+        for u in range(0, len(users_selected)):
+          user = users_selected[u]
+          user_selected = user_list[u]
+          if user:
+            print('User: ', user_list[u])
+            anvil.server.call('update_tradeexecution_table', coin1, coin2, coin3, 
                           targetposition_selected, batchsize_selected, limitprice_selected, subaccount_selected, tradedirection_selected,
                          best_limit_checked, market_order_checked, reduce_only_checked, take_profit_checked, stop_loss_checked,
                          trailing_stop_checked,slprice_selected, tpprice_selected, tsprice_selected, user_selected)
-        #anvil.server.call('update_tradejournal',slprice_selected, tpprice_selected, user_selected)
+            #anvil.server.call('update_tradejournal',slprice_selected, tpprice_selected, user_selected)
 
 
   def timer_1_tick(self, **event_args):
@@ -208,6 +224,11 @@ class Homepage(HomepageTemplate):
   def delete_exec_table_button_click(self, **event_args):
     """This method is called when the button is clicked"""
     anvil.server.call('delete_tradeexecution_table') # empty trade execution table, too avoid unwanted trades
+
+  def check_box_3_change(self, **event_args):
+    """This method is called when this checkbox is checked or unchecked"""
+    pass
+
 
  
 
