@@ -1,0 +1,230 @@
+dependencies: []
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {}
+- source: /runtime/services/anvil/users.yml
+  client_config: {allow_signup: false, enable_automatically: true, use_email: true,
+    confirm_email: true}
+  server_config: {user_table: users}
+- source: /runtime/services/anvil/secrets.yml
+  client_config: {}
+  server_config: {}
+package_name: Trading_Dashboard
+allow_embedding: false
+name: Clone of Trading Dashboard
+runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
+metadata: {logo_img: 'asset:Logo TradingDashboard v01.jpg'}
+startup_form: Homepage
+db_schema:
+  temp:
+    title: temp
+    client: none
+    server: full
+    columns: []
+  trade_directions:
+    title: trade_directions
+    client: search
+    server: full
+    columns:
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+  order_table:
+    title: order_table
+    client: none
+    server: full
+    columns:
+    - name: coin
+      admin_ui: {width: 200}
+      type: string
+    - name: id
+      admin_ui: {width: 200}
+      type: number
+    - name: limit_price_usd
+      admin_ui: {width: 200}
+      type: number
+    - name: side
+      admin_ui: {width: 200}
+      type: string
+    - name: remaining_size
+      admin_ui: {width: 200}
+      type: number
+    - name: type
+      admin_ui: {width: 200}
+      type: string
+  trade_journal:
+    title: trade_journal
+    client: search
+    server: full
+    columns:
+    - name: trade_time
+      admin_ui: {width: 200}
+      type: datetime
+    - name: type
+      admin_ui: {width: 122}
+      type: string
+    - name: symbol
+      admin_ui: {width: 96}
+      type: string
+    - name: size
+      admin_ui: {width: 91}
+      type: number
+    - name: price
+      admin_ui: {width: 98}
+      type: number
+    - name: stop_loss
+      admin_ui: {width: 122}
+      type: number
+    - name: take_profit
+      admin_ui: {width: 127}
+      type: number
+    - name: subaccount
+      admin_ui: {width: 119}
+      type: string
+  instruments:
+    title: instruments
+    client: search
+    server: full
+    columns:
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+  users:
+    title: Users
+    client: none
+    server: full
+    columns:
+    - name: email
+      admin_ui: {width: 200}
+      type: string
+    - name: enabled
+      admin_ui: {width: 100}
+      type: bool
+    - name: password_hash
+      admin_ui: {width: 200}
+      type: string
+    - name: confirmed_email
+      admin_ui: {width: 200}
+      type: bool
+    - name: last_login
+      admin_ui: {width: 200}
+      type: datetime
+    - name: n_password_failures
+      admin_ui: {width: 200}
+      type: number
+    - name: n_password_failures
+      admin_ui: {width: 200}
+      type: number
+  overview_table:
+    title: overview_table
+    client: none
+    server: full
+    columns:
+    - name: coin
+      admin_ui: {width: 88}
+      type: string
+    - name: price_usd
+      admin_ui: {width: 103}
+      type: number
+    - name: best_bid
+      admin_ui: {width: 100}
+      type: number
+    - name: best_ask
+      admin_ui: {width: 106}
+      type: number
+    - name: coin_spread
+      admin_ui: {width: 200}
+      type: number
+    - name: funding_rate
+      admin_ui: {width: 200}
+      type: number
+    - name: nb_coins
+      admin_ui: {width: 200}
+      type: number
+    - name: total_value_usd
+      admin_ui: {width: 200}
+      type: number
+  trade_execution:
+    title: trade_execution
+    client: full
+    server: full
+    columns:
+    - name: coin1
+      admin_ui: {width: 81}
+      type: string
+    - name: coin2
+      admin_ui: {width: 83}
+      type: string
+    - name: coin3
+      admin_ui: {width: 96}
+      type: string
+    - name: target_position
+      admin_ui: {width: 131}
+      type: number
+    - name: current_position
+      admin_ui: {width: 135}
+      type: number
+    - name: batch_size
+      admin_ui: {width: 137}
+      type: number
+    - name: limit_price
+      admin_ui: {width: 127}
+      type: number
+    - name: subaccount
+      admin_ui: {width: 135}
+      type: string
+    - name: trade_direction
+      admin_ui: {width: 134}
+      type: string
+    - name: best_limit
+      admin_ui: {width: 108}
+      type: bool
+    - name: market_order
+      admin_ui: {width: 129}
+      type: bool
+    - name: reduce_only
+      admin_ui: {width: 131}
+      type: bool
+    - name: take_profit
+      admin_ui: {width: 113}
+      type: bool
+    - name: stop_loss
+      admin_ui: {width: 107}
+      type: bool
+    - name: trailing_stop
+      admin_ui: {width: 120}
+      type: bool
+    - name: sl_price
+      admin_ui: {width: 96}
+      type: number
+    - name: tp_price
+      admin_ui: {width: 99}
+      type: number
+    - name: ts_price
+      admin_ui: {width: 101}
+      type: number
+  assets:
+    title: assets
+    client: search
+    server: full
+    columns:
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+  subaccounts:
+    title: subaccounts
+    client: search
+    server: full
+    columns:
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+secrets:
+  ftx_api_key:
+    value: {? '' : jimsXg/SmiOQSpVb6cdRA0paKush9CGFCnPnX55HwONAWNUR8OOTZ77TthT7c0OX1UGd9QtlVVtz4cp4H2mKfW/2WKfQfDQ+CByBckBeA/unhb8L+AHfvyoyUFC0rqRRrwv6bJkJWT65+D3kXushb8A9R4bsj60xAX7zHQzgc/Y4pjwCK2Dq}
+    type: secret
+  ftx_api_secret:
+    value: {? '' : OqWka3W7IhPfaWT+0bt8EB+cICa16oT0ijjd7ZyDinDqgW9No3bDKHeVzUSIf8OYOceoxWl4HnXh6ywX3g1jreAfgHYW6hsngGTQTmP3I9iRN0Pkb2G8tRbMASu5Uvn/gyiJmVoKqVG+FAmN7lLq09BNhPjf4lkKub04x7nGAfuDQNyn1pgU}
+    type: secret
+renamed: true
