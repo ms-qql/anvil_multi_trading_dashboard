@@ -1,652 +1,540 @@
-is_package: true
-container:
-  type: HtmlTemplate
-  properties: {html: '@theme:standard-page.html'}
-  data_bindings:
-  - {property: tag, code: 'self.item[''name'']'}
 components:
-- type: ColumnPanel
-  properties: {role: null, tooltip: '', border: '', foreground: '', visible: true,
-    wrap_on: mobile, col_spacing: small, spacing_above: small, col_widths: '{"NWPQRT":50,"IAAZBL":10,"ISOPLH":70,"XUMTRW":15}',
-    spacing_below: small, background: ''}
-  name: content_panel
-  layout_properties: {slot: default}
-  components:
-  - type: ColumnPanel
-    properties: {role: card, tooltip: '', border: '', foreground: '', visible: true,
-      wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{"CUHHAP":11,"WEMOEZ":19,"TIVTAI":30}',
-      spacing_below: small, background: ''}
-    name: card_1
-    layout_properties: {grid_position: 'ADVYGS,NWPQRT', full_width_row: true}
-    components:
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: Select Asset & Direction, font_size: null, font: '',
-        spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-        background: '', bold: true, underline: false, icon: ''}
+- components:
+  - components:
+    - layout_properties: {full_width_row: false, grid_position: 'WJXOXZ,WGZQDM'}
       name: label_2
-      layout_properties: {grid_position: 'WJXOXZ,WGZQDM', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Asset 1:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: true, icon: ''}
+      properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Select Asset & Direction, tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,YUSEAT'}
       name: label_4
-      layout_properties: {grid_position: 'ZYEEJK,YUSEAT'}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Instrument 1:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: true, icon: ''}
+      properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Asset 1:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,UAKUEG'}
       name: label_5
-      layout_properties: {grid_position: 'ZYEEJK,UAKUEG'}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Asset 2:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: true, icon: ''}
+      properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Instrument 1:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,PYNZYY'}
       name: label_6
-      layout_properties: {grid_position: 'ZYEEJK,PYNZYY'}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Instrument 2:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: true, icon: ''}
+      properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Asset 2:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,FWWIWX'}
       name: label_7
-      layout_properties: {grid_position: 'ZYEEJK,FWWIWX'}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Asset 3:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: true, icon: ''}
+      properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Instrument 2:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,WNDLGN'}
       name: label_14
-      layout_properties: {grid_position: 'ZYEEJK,WNDLGN'}
-    - type: Label
-      properties: {role: null, align: center, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Instrument 3:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: true, icon: ''}
+      properties: {align: center, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Asset 3:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'ZYEEJK,AOKZLF'}
       name: label_15
-      layout_properties: {grid_position: 'ZYEEJK,AOKZLF'}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
-        placeholder: BTC
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
-        background: ''
-        bold: false
-        underline: false
-        include_placeholder: true
-      name: asset1_drop_down
-      layout_properties: {grid_position: 'LTLFEV,FVPDVP'}
+      properties: {align: center, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Instrument 3:', tooltip: '', underline: true, visible: true}
+      type: Label
+    - data_bindings:
+      - {code: 'self.item[''asset1_value'']', property: selected_value, writeback: true}
       event_bindings: {change: asset1_drop_down_change}
-      data_bindings:
-      - {property: selected_value, code: 'self.item[''asset1_value'']', writeback: true}
-    - type: DropDown
+      layout_properties: {grid_position: 'LTLFEV,FVPDVP'}
+      name: asset1_drop_down
       properties:
-        role: null
         align: full
-        tooltip: ''
-        placeholder: PERP
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
         background: ''
         bold: false
-        underline: false
-        include_placeholder: true
-      name: instrument1_drop_down
-      layout_properties: {grid_position: 'LTLFEV,YOFTYF'}
-      event_bindings: {change: instrument1_drop_down_change}
-      data_bindings:
-      - {property: selected_value, code: 'self.item[''instrument1_dropdown'']', writeback: true}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
-        placeholder: ETH
         border: ''
         enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
         font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
-        background: ''
-        bold: false
-        underline: false
-        include_placeholder: true
-      name: asset2_drop_down
-      layout_properties: {grid_position: 'LTLFEV,ZNURMM'}
-      event_bindings: {change: asset2_drop_down_change}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
-        placeholder: PERP
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
         font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
-        background: ''
-        bold: false
-        underline: false
+        foreground: ''
         include_placeholder: true
-      name: instrument2_drop_down
-      layout_properties: {grid_position: 'LTLFEV,OCLOPG'}
-      event_bindings: {change: instrument2_drop_down_change}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
+        italic: false
+        items: []
         placeholder: BTC
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
+        role: null
         spacing_above: small
         spacing_below: small
-        italic: false
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - data_bindings:
+      - {code: 'self.item[''instrument1_dropdown'']', property: selected_value, writeback: true}
+      event_bindings: {change: instrument1_drop_down_change}
+      layout_properties: {grid_position: 'LTLFEV,YOFTYF'}
+      name: instrument1_drop_down
+      properties:
+        align: full
         background: ''
         bold: false
-        underline: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
         include_placeholder: true
-      name: asset3_drop_down
-      layout_properties: {grid_position: 'LTLFEV,UPBHSK'}
-      event_bindings: {change: asset3_drop_down_change}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
+        italic: false
+        items: []
         placeholder: PERP
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
+        role: null
         spacing_above: small
         spacing_below: small
-        italic: false
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - event_bindings: {change: asset2_drop_down_change}
+      layout_properties: {grid_position: 'LTLFEV,ZNURMM'}
+      name: asset2_drop_down
+      properties:
+        align: full
         background: ''
         bold: false
-        underline: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
         include_placeholder: true
-      name: instrument3_drop_down
+        italic: false
+        items: []
+        placeholder: ETH
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - event_bindings: {change: instrument2_drop_down_change}
+      layout_properties: {grid_position: 'LTLFEV,OCLOPG'}
+      name: instrument2_drop_down
+      properties:
+        align: full
+        background: ''
+        bold: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
+        include_placeholder: true
+        italic: false
+        items: []
+        placeholder: PERP
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - event_bindings: {change: asset3_drop_down_change}
+      layout_properties: {grid_position: 'LTLFEV,UPBHSK'}
+      name: asset3_drop_down
+      properties:
+        align: full
+        background: ''
+        bold: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
+        include_placeholder: true
+        italic: false
+        items: []
+        placeholder: BTC
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - event_bindings: {change: instrument3_drop_down_change}
       layout_properties: {grid_position: 'LTLFEV,MMRHFK'}
-      event_bindings: {change: instrument3_drop_down_change}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Target Position:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      name: instrument3_drop_down
+      properties:
+        align: full
+        background: ''
+        bold: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
+        include_placeholder: true
+        italic: false
+        items: []
+        placeholder: PERP
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,SIEPMT'}
       name: label_8
-      layout_properties: {grid_position: 'JUYPTD,SIEPMT', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Batch Size:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Target Position:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,QGWMER'}
       name: label_9
-      layout_properties: {grid_position: 'JUYPTD,QGWMER', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Limit Price:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Batch Size:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,FHBPWM'}
       name: label_10
-      layout_properties: {grid_position: 'JUYPTD,FHBPWM', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Stop Loss:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Limit Price:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,HLVAXW'}
       name: label_17
-      layout_properties: {grid_position: 'JUYPTD,HLVAXW', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Take Profit:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Stop Loss:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,LRTDUM'}
       name: label_18
-      layout_properties: {grid_position: 'JUYPTD,LRTDUM', full_width_row: false}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Subaccount:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Take Profit:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'JUYPTD,BOJFJC'}
       name: label_12
-      layout_properties: {grid_position: 'JUYPTD,BOJFJC', full_width_row: false}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Subaccount:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - event_bindings: {pressed_enter: input_target_position_pressed_enter}
+      layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,XAGERZ'}
       name: input_target_position
-      layout_properties: {grid_position: 'HYCOFZ,XAGERZ', full_width_row: false}
-      event_bindings: {pressed_enter: input_target_position_pressed_enter}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,DWTTFP'}
       name: input_batch_size
-      layout_properties: {grid_position: 'HYCOFZ,DWTTFP', full_width_row: false}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,KPKKFP'}
       name: input_limit_price
-      layout_properties: {grid_position: 'HYCOFZ,KPKKFP', full_width_row: false}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,PAXUOG'}
       name: input_sl_price
-      layout_properties: {grid_position: 'HYCOFZ,PAXUOG', full_width_row: false}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: small, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,SCRHIJ'}
       name: input_tp_price
-      layout_properties: {grid_position: 'HYCOFZ,SCRHIJ', full_width_row: false}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
-        placeholder: Matrix
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
-        background: ''
-        bold: false
-        underline: false
-        include_placeholder: true
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '', role: null, spacing_above: small, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - event_bindings: {change: subaccount_drop_down_change}
+      layout_properties: {full_width_row: false, grid_position: 'HYCOFZ,ZAKYQI'}
       name: subaccount_drop_down
-      layout_properties: {grid_position: 'HYCOFZ,ZAKYQI', full_width_row: false}
-      event_bindings: {change: subaccount_drop_down_change}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: Trade Execution, font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: false, icon: ''}
-      name: label_13
-      layout_properties: {grid_position: 'QUNUSQ,KMZLQC'}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Trade & Direction:', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
-      name: label_3
-      layout_properties: {grid_position: 'VANSSP,CUHHAP'}
-    - type: DropDown
       properties:
-        role: null
         align: full
-        tooltip: ''
-        placeholder: Select...
-        border: ''
-        enabled: true
-        foreground: ''
-        items: []
-        visible: true
-        font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
-        italic: false
         background: ''
         bold: false
-        underline: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
         include_placeholder: true
-      name: tradedirection_drop_down
-      layout_properties: {grid_position: 'VANSSP,WEMOEZ'}
-      event_bindings: {change: drop_down_1_change}
-    - type: Button
-      properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Execute Trade, font_size: null, font: '',
-        spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false, icon: 'fa:bomb'}
-      name: execution_button
-      layout_properties: {grid_position: 'VANSSP,TIVTAI'}
-      event_bindings: {click: execution_button_click}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: Trade Execution Table, font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: false, icon: ''}
-      name: label_16
-      layout_properties: {grid_position: 'FIWWCP,WKOAEG'}
-    - type: DataGrid
-      properties:
-        role: null
-        columns:
-        - {id: YZYPFE, title: Coin1, data_key: coin1}
-        - {id: TBLLZB, title: Coin2, data_key: coin2}
-        - {id: SWUWQN, title: Coin3, data_key: coin3}
-        - {id: FMHPSP, title: Target Position, data_key: target_position}
-        - {id: XNNWSE, title: Batch Size, data_key: batch_size}
-        - {id: YYMIWA, title: Limit Price, data_key: limit_price}
-        - {id: YPZKGF, title: Subaccount, data_key: subaccount}
-        - {id: LYDEKO, title: Trade Direction, data_key: trade_direction}
-        - {id: VOKCZZ, title: Best Limit, data_key: best_limit}
-        - {id: OOPOQS, title: Market Order, data_key: market_order}
-        - {id: HDSSAK, title: Reduce Only, data_key: reduce_only}
-        - {id: IGJZEM, title: Stop Loss, data_key: stop_loss}
-        - {id: PQAPIQ, title: Take Profit, data_key: take_profit}
-        - {id: NUSGGW, title: Trailing Stop, data_key: trailing_stop}
-        - {id: DLEOWW, title: StopLoss Price, data_key: sl_price}
-        - {id: IGAJXX, title: TakeProfit Price, data_key: tp_price}
-        - {id: QZGCPD, title: TrailStop Price, data_key: ts_price}
-        - {id: YTIYUH, title: Current Position, data_key: current_position}
-        auto_header: true
-        tooltip: ''
-        border: ''
-        foreground: ''
-        rows_per_page: 20
-        visible: true
-        show_page_controls: true
-        spacing_above: small
-        spacing_below: small
-        background: ''
-      name: data_grid_3
-      layout_properties: {grid_position: 'LBCWLA,AHJVAJ'}
-      components:
-      - type: RepeatingPanel
-        properties: {spacing_above: none, spacing_below: none, item_template: Homepage.RowTemplate3}
-        name: repeating_panel_execution_table
-        layout_properties: {}
-  - type: ColumnPanel
-    properties: {role: card, col_widths: '{}'}
-    name: card_4
-    layout_properties: {grid_position: 'ADVYGS,IAAZBL', full_width_row: true}
-    components:
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: User, font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
-      name: label_20
-      layout_properties: {grid_position: 'SUNBDD,FGXWLS'}
-    - type: DropDown
-      properties:
-        role: null
-        align: full
-        tooltip: ''
-        placeholder: ''
-        border: ''
-        enabled: true
-        foreground: ''
-        items: [user1_ms]
-        visible: true
-        font_size: null
-        font: ''
-        spacing_above: small
-        spacing_below: small
         italic: false
+        items: []
+        placeholder: Matrix
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - layout_properties: {grid_position: 'QUNUSQ,KMZLQC'}
+      name: label_13
+      properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Trade Execution, tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'VANSSP,CUHHAP'}
+      name: label_3
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: 'Trade & Direction:', tooltip: '', underline: false, visible: true}
+      type: Label
+    - event_bindings: {change: drop_down_1_change}
+      layout_properties: {grid_position: 'VANSSP,WEMOEZ'}
+      name: tradedirection_drop_down
+      properties:
+        align: full
         background: ''
         bold: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
+        include_placeholder: true
+        italic: false
+        items: []
+        placeholder: Select...
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
         underline: false
-        include_placeholder: false
+        visible: true
+      type: DropDown
+    - event_bindings: {click: execution_button_click}
+      layout_properties: {grid_position: 'VANSSP,TIVTAI'}
+      name: execution_button
+      properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: 'fa:bomb', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Execute Trade, tooltip: '', underline: false, visible: true}
+      type: Button
+    - layout_properties: {grid_position: 'FIWWCP,WKOAEG'}
+      name: label_16
+      properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Trade Execution Table, tooltip: '', underline: false, visible: true}
+      type: Label
+    - components:
+      - layout_properties: {}
+        name: repeating_panel_execution_table
+        properties: {item_template: Homepage.RowTemplate3, spacing_above: none, spacing_below: none}
+        type: RepeatingPanel
+      layout_properties: {grid_position: 'LBCWLA,AHJVAJ'}
+      name: data_grid_3
+      properties:
+        auto_header: true
+        background: ''
+        border: ''
+        columns:
+        - {data_key: coin1, id: YZYPFE, title: Coin1}
+        - {data_key: coin2, id: TBLLZB, title: Coin2}
+        - {data_key: coin3, id: SWUWQN, title: Coin3}
+        - {data_key: target_position, id: FMHPSP, title: Target Position}
+        - {data_key: batch_size, id: XNNWSE, title: Batch Size}
+        - {data_key: limit_price, id: YYMIWA, title: Limit Price}
+        - {data_key: subaccount, id: YPZKGF, title: Subaccount}
+        - {data_key: trade_direction, id: LYDEKO, title: Trade Direction}
+        - {data_key: best_limit, id: VOKCZZ, title: Best Limit}
+        - {data_key: market_order, id: OOPOQS, title: Market Order}
+        - {data_key: reduce_only, id: HDSSAK, title: Reduce Only}
+        - {data_key: stop_loss, id: IGJZEM, title: Stop Loss}
+        - {data_key: take_profit, id: PQAPIQ, title: Take Profit}
+        - {data_key: trailing_stop, id: NUSGGW, title: Trailing Stop}
+        - {data_key: sl_price, id: DLEOWW, title: StopLoss Price}
+        - {data_key: tp_price, id: IGAJXX, title: TakeProfit Price}
+        - {data_key: ts_price, id: QZGCPD, title: TrailStop Price}
+        - {data_key: current_position, id: YTIYUH, title: Current Position}
+        foreground: ''
+        role: null
+        rows_per_page: 20
+        show_page_controls: true
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        visible: true
+      type: DataGrid
+    layout_properties: {full_width_row: true, grid_position: 'ADVYGS,NWPQRT'}
+    name: card_1
+    properties: {background: '', border: '', col_spacing: medium, col_widths: '{"CUHHAP":11,"WEMOEZ":19,"TIVTAI":30}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+    type: ColumnPanel
+  - components:
+    - layout_properties: {grid_position: 'SUNBDD,FGXWLS'}
+      name: label_20
+      properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: User, tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'SUNBDD,UPZGWW'}
       name: user_drop_down
-      layout_properties: {grid_position: 'SUNBDD,UPZGWW'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user1_ms,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: true, underline: false}
+      properties:
+        align: full
+        background: ''
+        bold: false
+        border: ''
+        enabled: true
+        font: ''
+        font_size: null
+        foreground: ''
+        include_placeholder: false
+        italic: false
+        items: [user1_ms]
+        placeholder: ''
+        role: null
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        underline: false
+        visible: true
+      type: DropDown
+    - layout_properties: {grid_position: 'AGNIKU,YNOUEY'}
       name: user1_check_box
-      layout_properties: {grid_position: 'AGNIKU,YNOUEY'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user2_jf,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: true, underline: false}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: true, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user1_ms, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'AGNIKU,ZFMQKO'}
       name: user2_check_box
-      layout_properties: {grid_position: 'AGNIKU,ZFMQKO'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user3_qq,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
-      name: user3_check_box
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: true, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user2_jf, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - event_bindings: {change: check_box_3_change}
       layout_properties: {grid_position: 'OCPXEJ,QUFEBL'}
-      event_bindings: {change: check_box_3_change}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user4_arf,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
+      name: user3_check_box
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user3_qq, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'OCPXEJ,TLAQEH'}
       name: user4_check_box
-      layout_properties: {grid_position: 'OCPXEJ,TLAQEH'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user5_anf,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user4_arf, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'VJLLVJ,VESSBA'}
       name: user5_check_box
-      layout_properties: {grid_position: 'VJLLVJ,VESSBA'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user6_als,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user5_anf, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'VJLLVJ,RPIGCR'}
       name: user6_check_box
-      layout_properties: {grid_position: 'VJLLVJ,RPIGCR'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: user7_ber,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user6_als, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'NRPJZL,CEEDCQ'}
       name: user7_check_box
-      layout_properties: {grid_position: 'NRPJZL,CEEDCQ'}
-    - type: Label
-      properties: {}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: user7_ber, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'CKDQWN,LJDYIV'}
       name: user_selection_sum
-      layout_properties: {grid_position: 'CKDQWN,LJDYIV'}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: Options, font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: small, italic: false, background: '', bold: true,
-        underline: false, icon: ''}
+      properties: {}
+      type: Label
+    - layout_properties: {full_width_row: false, grid_position: 'MXNLBD,YSHJDI'}
       name: label_11
-      layout_properties: {grid_position: 'MXNLBD,YSHJDI', full_width_row: false}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Best Limit, font_size: null, font: '',
-        spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, checked: true, underline: false}
+      properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Options, tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'SLZEEM,CHIAXU'}
       name: best_limit_check_box
-      layout_properties: {grid_position: 'SLZEEM,CHIAXU'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Market Order, font_size: null, font: '',
-        spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, checked: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', checked: true, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Best Limit, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'SLZEEM,OWXOKD'}
       name: market_order_check_box
-      layout_properties: {grid_position: 'SLZEEM,OWXOKD'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Reduce Only, font_size: null, font: '',
-        spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, checked: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Market Order, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'HEBOOS,PBFRKG'}
       name: reduce_only_check_box
-      layout_properties: {grid_position: 'HEBOOS,PBFRKG'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Stop Loss, font_size: null, font: '',
-        spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, checked: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Reduce Only, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'HEBOOS,VBSNXO'}
       name: stop_loss_check_box
-      layout_properties: {grid_position: 'HEBOOS,VBSNXO'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Take Profit, font_size: null, font: '',
-        spacing_above: small, spacing_below: small, italic: false, background: '',
-        bold: false, checked: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Stop Loss, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'LYXHOZ,QBCPKR'}
       name: take_profit_check_box
-      layout_properties: {grid_position: 'LYXHOZ,QBCPKR'}
-    - type: CheckBox
-      properties: {role: null, align: left, tooltip: '', border: '', enabled: true,
-        foreground: '', allow_indeterminate: false, visible: true, text: Trailing Stop,
-        font_size: null, font: '', spacing_above: small, spacing_below: small, italic: false,
-        background: '', bold: false, checked: false, underline: false}
+      properties: {align: left, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Take Profit, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'LYXHOZ,JINLAS'}
       name: trailing_stop_check_box
-      layout_properties: {grid_position: 'LYXHOZ,JINLAS'}
-    - type: Label
-      properties: {role: null, align: left, tooltip: '', border: '', foreground: '',
-        visible: true, text: 'Trailing Stop (- for stop loss)
-
-          (absolute price-delta )', font_size: null, font: '', spacing_above: small,
-        icon_align: left, spacing_below: none, italic: false, background: '', bold: false,
-        underline: false, icon: ''}
+      properties: {align: left, allow_indeterminate: false, background: '', bold: false, border: '', checked: false, enabled: true, font: '', font_size: null, foreground: '', italic: false, role: null, spacing_above: small, spacing_below: small, text: Trailing Stop, tooltip: '', underline: false, visible: true}
+      type: CheckBox
+    - layout_properties: {grid_position: 'KKETAC,JPONQC'}
       name: label_19
-      layout_properties: {grid_position: 'KKETAC,JPONQC'}
-    - type: TextBox
-      properties: {role: null, align: left, hide_text: false, tooltip: '', placeholder: '0',
-        border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
-        font: '', spacing_above: none, type: number, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false}
+      properties:
+        align: left
+        background: ''
+        bold: false
+        border: ''
+        font: ''
+        font_size: null
+        foreground: ''
+        icon: ''
+        icon_align: left
+        italic: false
+        role: null
+        spacing_above: small
+        spacing_below: none
+        text: |-
+          Trailing Stop (- for stop loss)
+          (absolute price-delta )
+        tooltip: ''
+        underline: false
+        visible: true
+      type: Label
+    - layout_properties: {grid_position: 'KJCCSO,JNMOKM'}
       name: input_trailing_stop
-      layout_properties: {grid_position: 'KJCCSO,JNMOKM'}
-    - type: Button
-      properties: {role: primary-color, align: full, tooltip: '', border: '', enabled: true,
-        foreground: '', visible: true, text: Delete Exec-Table, font_size: null, font: '',
-        spacing_above: large, icon_align: left, spacing_below: small, italic: false,
-        background: '', bold: false, underline: false, icon: ''}
+      properties: {align: left, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', hide_text: false, italic: false, placeholder: '0', role: null, spacing_above: none, spacing_below: small, text: '', tooltip: '', type: number, underline: false, visible: true}
+      type: TextBox
+    - event_bindings: {click: delete_exec_table_button_click}
+      layout_properties: {full_width_row: false, grid_position: 'MAHUFZ,GOKVUS'}
       name: delete_exec_table_button
-      layout_properties: {grid_position: 'MAHUFZ,GOKVUS', full_width_row: false}
-      event_bindings: {click: delete_exec_table_button_click}
-  - type: ColumnPanel
-    properties: {role: card, col_widths: '{}'}
-    name: card_3
-    layout_properties: {grid_position: 'IYIUIC,ISOPLH', full_width_row: true}
-    components:
-    - type: DataGrid
-      properties:
-        role: null
-        columns:
-        - {id: QXROIU, title: Coin, data_key: coin}
-        - {id: RKIEPM, title: Price Usd, data_key: price_usd}
-        - {id: WBEOUH, title: Best Bid, data_key: best_bid}
-        - {id: ANIYDI, title: Best Ask, data_key: best_ask}
-        - {id: BNYQGA, title: Coin Spread, data_key: coin_spread}
-        - {id: BAWMQE, title: Funding Rate, data_key: funding_rate}
-        - {id: BSFEEH, title: Nb Coins, data_key: nb_coins}
-        - {id: PRPVFV, title: Total Value, data_key: total_value_usd}
-        auto_header: true
-        tooltip: ''
-        border: ''
-        foreground: ''
-        rows_per_page: 20
-        visible: true
-        show_page_controls: true
-        spacing_above: small
-        spacing_below: small
-        background: ''
-      name: data_grid_1
-      layout_properties: {grid_position: 'YOHOIM,BZDLMB'}
-      components:
-      - type: RepeatingPanel
-        properties: {spacing_above: none, spacing_below: none, item_template: Homepage.RowTemplate1}
+      properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: large, spacing_below: small, text: Delete Exec-Table, tooltip: '', underline: false, visible: true}
+      type: Button
+    layout_properties: {full_width_row: true, grid_position: 'ADVYGS,IAAZBL'}
+    name: card_4
+    properties: {col_widths: '{}', role: card}
+    type: ColumnPanel
+  - components:
+    - components:
+      - layout_properties: {}
         name: repeating_panel_overview_table
-        layout_properties: {}
-    - type: DataGrid
+        properties: {item_template: Homepage.RowTemplate1, spacing_above: none, spacing_below: none}
+        type: RepeatingPanel
+      layout_properties: {grid_position: 'YOHOIM,BZDLMB'}
+      name: data_grid_1
       properties:
-        role: null
-        columns:
-        - {id: LGNSFN, title: Coin, data_key: coin}
-        - {id: KAITMN, title: Id, data_key: id}
-        - {id: DOVGPH, title: Limit Price (USD), data_key: limit_price_usd}
-        - {id: XFFEKY, title: Side, data_key: side}
-        - {id: SMUDUI, title: Remaining Size, data_key: remaining_size}
-        - {id: MZNOFT, title: Type, data_key: type}
         auto_header: true
-        tooltip: ''
+        background: ''
         border: ''
+        columns:
+        - {data_key: coin, id: QXROIU, title: Coin}
+        - {data_key: price_usd, id: RKIEPM, title: Price Usd}
+        - {data_key: best_bid, id: WBEOUH, title: Best Bid}
+        - {data_key: best_ask, id: ANIYDI, title: Best Ask}
+        - {data_key: coin_spread, id: BNYQGA, title: Coin Spread}
+        - {data_key: funding_rate, id: BAWMQE, title: Funding Rate}
+        - {data_key: nb_coins, id: BSFEEH, title: Nb Coins}
+        - {data_key: total_value_usd, id: PRPVFV, title: Total Value}
         foreground: ''
+        role: null
         rows_per_page: 20
-        visible: true
         show_page_controls: true
         spacing_above: small
         spacing_below: small
-        background: ''
-      name: data_grid_2
-      layout_properties: {grid_position: 'FRMPOX,TMFSBD'}
-      components:
-      - type: RepeatingPanel
-        properties: {spacing_above: none, spacing_below: none, item_template: Homepage.RowTemplate2}
+        tooltip: ''
+        visible: true
+      type: DataGrid
+    - components:
+      - layout_properties: {}
         name: repeating_panel_order_table
-        layout_properties: {}
-  - type: ColumnPanel
-    properties: {role: card, tooltip: '', border: '', foreground: '', visible: true,
-      wrap_on: mobile, col_spacing: medium, spacing_above: small, col_widths: '{}',
-      spacing_below: small, background: ''}
+        properties: {item_template: Homepage.RowTemplate2, spacing_above: none, spacing_below: none}
+        type: RepeatingPanel
+      layout_properties: {grid_position: 'FRMPOX,TMFSBD'}
+      name: data_grid_2
+      properties:
+        auto_header: true
+        background: ''
+        border: ''
+        columns:
+        - {data_key: coin, id: LGNSFN, title: Coin}
+        - {data_key: id, id: KAITMN, title: Id}
+        - {data_key: limit_price_usd, id: DOVGPH, title: Limit Price (USD)}
+        - {data_key: side, id: XFFEKY, title: Side}
+        - {data_key: remaining_size, id: SMUDUI, title: Remaining Size}
+        - {data_key: type, id: MZNOFT, title: Type}
+        foreground: ''
+        role: null
+        rows_per_page: 20
+        show_page_controls: true
+        spacing_above: small
+        spacing_below: small
+        tooltip: ''
+        visible: true
+      type: DataGrid
+    layout_properties: {full_width_row: true, grid_position: 'IYIUIC,ISOPLH'}
+    name: card_3
+    properties: {col_widths: '{}', role: card}
+    type: ColumnPanel
+  - components: []
+    layout_properties: {full_width_row: true, grid_position: 'IYIUIC,XUMTRW AWRZAE,ESELAY'}
     name: card_2
-    layout_properties: {grid_position: 'IYIUIC,XUMTRW AWRZAE,ESELAY', full_width_row: true}
-    components: []
-  - type: Plot
-    properties: {height: 292}
+    properties: {background: '', border: '', col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+    type: ColumnPanel
+  - layout_properties: {full_width_row: true, grid_position: 'IYIUIC,XUMTRW PFEBPV,OFXPSV'}
     name: price_plot
-    layout_properties: {grid_position: 'IYIUIC,XUMTRW PFEBPV,OFXPSV', full_width_row: true}
-- type: FlowPanel
-  properties: {}
+    properties: {height: 292}
+    type: Plot
+  layout_properties: {slot: default}
+  name: content_panel
+  properties: {background: '', border: '', col_spacing: small, col_widths: '{"NWPQRT":50,"IAAZBL":10,"ISOPLH":70,"XUMTRW":15}', foreground: '', role: null, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+  type: ColumnPanel
+- layout_properties: {slot: nav-right}
   name: navbar_links
-  layout_properties: {slot: nav-right}
-- type: Label
-  properties: {role: null, align: left, tooltip: '', border: '', foreground: '', visible: true,
-    text: Multi-Trading Dashboard, font_size: null, font: '', spacing_above: small,
-    icon_align: left, spacing_below: small, italic: false, background: '', bold: false,
-    underline: false, icon: ''}
+  properties: {}
+  type: FlowPanel
+- layout_properties: {slot: title}
   name: label_1
-  layout_properties: {slot: title}
-- type: Timer
-  properties: {interval: 5}
+  properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Multi-Trading Dashboard, tooltip: '', underline: false, visible: true}
+  type: Label
+- event_bindings: {tick: timer_1_tick}
   name: timer_1
-  event_bindings: {tick: timer_1_tick}
+  properties: {interval: 5}
+  type: Timer
+container:
+  data_bindings:
+  - {code: 'self.item[''name'']', property: tag}
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate
+is_package: true
